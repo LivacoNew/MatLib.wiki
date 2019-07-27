@@ -20,8 +20,9 @@ Example: MatLib.ResetTheme()<br>
 ## MatLib.SetDarkMode
 Sets the elements into Dark Mode. Dark Mode is what is says, a Dark Mode.
 <br>
-Usage: MatLib.SetDarkMode(enabled)
+Usage: MatLib.SetDarkMode(enabled, themeOverride)
 * enabled - If dark mode should be enabled or not.
+* themeOverride - (optional) If true, this will override the Theme Color to be a grey/black. This usually looks better, however you don't need to input this.
 
 Example: MatLib.SetDarkMode(true)<br>
 <br>
