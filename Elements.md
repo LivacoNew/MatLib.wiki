@@ -33,7 +33,7 @@ Usage: MatLib.Text(parent, xPos, yPos, text)
 * yPos - The Y Position of the text inside the parent.
 * text- The text to display.
 
-Example: MatLib.Text(examplePanel, 250, 250, "TheXnator is in denial about his xAdmin being better than Owain's xAdmin.")<br>
+Example: MatLib.Text(examplePanel, 250, 250, "TheXnator is in denial about his xAdmin being worse than Owain's xAdmin.")<br>
 <br>
 
 ## MatLib.Button
@@ -46,7 +46,7 @@ Usage: MatLib.Button(parent, xPos, yPos, width, height, text)
 * height - The height of the button.
 * text - The text inside the button.
 
-Example: MatLib.Button(examplePanel, 250, 250, 100, 50, "Yes, I agree he's gay.")<br>
+Example: MatLib.Button(examplePanel, 250, 250, 100, 50, "Yes, I agree TheXnator's gay.")<br>
 <br>
 
 ## MatLib.ScrollPanel
@@ -116,5 +116,5 @@ Usage: MatLib.Notice(title, text)
 * title - The title of the frame.
 * text - The text inside the notice.
 
-Example: MatLib.Notice("Example Notice", "Owain has a big forehead.")<br>
+Example: MatLib.Notice("Example Notice", "Owain has 2ft long legs.")<br>
 <br>
